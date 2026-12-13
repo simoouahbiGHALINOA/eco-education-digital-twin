@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🎓 📚 🪞 🧬 🧰 🍿 🐌 Education Digital Twin
+## 🎓 Education Digital Twin
 
-**About:** Bounded education digital twin for course and cohort capacity, resource utilization, and enrollment constraint validation.
+**About 📚:** Bounded education digital twin for course and cohort capacity, 🪞 resource utilization, and enrollment constraint validation. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-education-digital-twin/](https://simoouahbighalinoa.github.io/eco-education-digital-twin/)
+🧬 **Website:** [https://simoouahbighalinoa.github.io/eco-education-digital-twin/](https://simoouahbighalinoa.github.io/eco-education-digital-twin/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍿
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐌 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
