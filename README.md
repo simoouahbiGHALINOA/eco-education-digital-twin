@@ -73,3 +73,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-education-digital-twin) | [README](https://github.com/simoouahbiGHALINOA/eco-education-digital-twin#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-education-digital-twin/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Education Digital Twin** - Bounded education digital twin for course and cohort capacity, resource utilization, and enrollment constraint validation.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-education-digital-twin/](https://simoouahbighalinoa.github.io/eco-education-digital-twin/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
