@@ -1,0 +1,11 @@
+{
+  "courses": [
+    {
+      "id": "c1",
+      "title": "Foundations",
+      "capacity": 8
+    }
+  ],
+  "cohorts": [],
+  "resources": []
+}
