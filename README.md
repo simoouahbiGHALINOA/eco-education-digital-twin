@@ -1,43 +1,133 @@
-# ECO-SYS Education Digital Twin
+<!-- ECO-SYS LICENSE BRANDING START -->
+<p align="center">
+  <a href="https://docs.github.com/en/site-policy"><img src="./public/assets/GIT.png"
+         alt="Git"
+         width="116"
+         height="61"
+         style="object-fit:contain; vertical-align:middle; margin:12px 30px;"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.0661619230.com"><img src="./public/assets/LOGOO.png"
+         alt="ECO-SYS"
+         width="116"
+         height="116"
+         style="object-fit:scale-down; vertical-align:middle; margin:0px 0px;"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://opensource.org/licenses/MIT"><img src="./public/assets/MIT.png"
+         alt="MIT License"
+         width="116"
+         height="61"
+         style="object-fit:contain; vertical-align:middle; margin:12px 30px;"></a>
+</p>
 
-A bounded, dependency-free digital twin for course capacity, cohort enrollment, and education resource utilization. The service rejects enrollments that exceed a course's configured capacity and reports available capacity and utilization ratios.
+# ECO-SYS | EDUCATION DIGITAL TWIN
 
-## Run locally
+### Bounded education digital 🎓 twin for 📚 course and 🪞 cohort capacity, 🧬 resource utilization, 🧰 and enrollment 🍿 constraint validation. 🐌 | ECO-SYS
 
-Requires Node.js 20 or newer.
+<p align="center">
+  <strong>EDUCATION DIGITAL TWIN | ECO-SYS Engineering | Open Collaboration</strong>
+</p>
 
-```sh
-npm ci
-npm test
-npm run lint
-npm run build
-npm start
+---
+
+## Project Overview
+
+**EDUCATION DIGITAL TWIN** is a repository in the broader ECO-SYS ecosystem.
+
+Bounded education digital 🎓 twin for 📚 course and 🪞 cohort capacity, 🧬 resource utilization, 🧰 and enrollment 🍿 constraint validation. 🐌 | ECO-SYS
+
+This repository is maintained as an independent, focused engineering project. It follows the ECO-SYS principles of modularity, interoperability, reliability, security, and responsible resource use.
+
+It also includes a bounded education digital twin API for course, cohort, and resource capacity. See the [API guide](docs/api.md) for setup, endpoints, and validation rules.
+
+---
+
+## Ecosystem
+
+ECO-SYS is a collection of interconnected applications, infrastructure components, developer tools, and research projects. This repository contributes a focused capability to that environment.
+
+- **Repository:** [simoouahbiGHALINOA/eco-education-digital-twin](https://github.com/simoouahbiGHALINOA/eco-education-digital-twin)
+- **Ecosystem:** [HYPERSCALE-ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+- **Official website:** [0661619230.com](https://www.0661619230.com/)
+
+---
+
+## Architecture Direction
+
+```mermaid
+flowchart LR
+  Source[Repository Source] --> Integration[Shared ECO-SYS Contracts]
+  Integration --> Services[Applications and Services]
+  Services --> Validation[Tests and Validation]
+  Validation --> Delivery[Documentation and Releases]
 ```
 
-The API listens on `http://127.0.0.1:4173`. Set `PORT` to change the port and `ECO_DATA_DIR` to change the directory used for the atomic JSON state file.
+The repository should be developed and reviewed against explicit contracts and verifiable behavior. Where integrations exist, they should remain documented, observable, and independently testable.
 
-## API
+---
 
-- `GET /health` — service status.
-- `GET /courses`, `POST /courses` — define courses using `id`, `title`, and integer `capacity`.
-- `GET /cohorts`, `POST /cohorts` — register cohorts using `id`, `courseId`, and integer `learnerCount`.
-- `GET /resources`, `POST /resources` — register resources using `id`, `name`, integer `capacity`, and integer `allocated`.
-- `GET /twin` — report each course's enrolled, available, and utilization values and each resource's available capacity and utilization.
+## Repository Structure
 
-Example:
+Project-specific paths vary. The repository root and its project documentation are the authoritative guides to the current source, tests, configuration, scripts, and supporting assets.
 
-```sh
-curl -X POST http://127.0.0.1:4173/courses \
-  -H 'content-type: application/json' \
-  -d '{"id":"biology-101","title":"Biology 101","capacity":40}'
-curl -X POST http://127.0.0.1:4173/cohorts \
-  -H 'content-type: application/json' \
-  -d '{"id":"fall-a","courseId":"biology-101","learnerCount":28}'
-curl http://127.0.0.1:4173/twin
+## Language metrics
+
+<!-- language-metrics:start -->
+| Language | Equal starter share | Measured source share | Files | File types | Starter |
+|----------|---------------------|-----------------------|-------|------------|---------|
+| 🦀 Rust | 12.5% | 1.2% | 1 | `.rs` | [Open](./starters/rust/README.md) |
+| 🐹 Go | 12.5% | 1.1% | 2 | `.go` | [Open](./starters/go/README.md) |
+| 🐍 Python | 12.5% | 2.6% | 4 | `.py` | [Open](./starters/python/README.md) |
+| 🔷 TypeScript | 12.5% | 34.0% | 18 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| ⚡ JavaScript | 12.5% | 31.1% | 10 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
+| 🗃️ SQL | 12.5% | 0.9% | 5 | `.sql` | [Open](./starters/sql/README.md) |
+| 🎨 CSS | 12.5% | 28.3% | 6 | `.css` | [Open](./starters/css/README.md) |
+| 🌐 HTML | 12.5% | 0.8% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
+<!-- language-metrics:end -->
+
+---
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/simoouahbiGHALINOA/eco-education-digital-twin.git
+cd eco-education-digital-twin
 ```
 
-Counts are non-negative safe integers capped at 100,000; allocated resource counts cannot exceed their capacity. A cohort must reference a known course, and the sum of cohorts for a course cannot exceed course capacity. A zero-capacity entity reports zero utilization.
+Review the project configuration and documentation for the required runtime, dependencies, and validation commands.
 
-## Design and scope
+---
 
-See [the architecture guide](docs/architecture.md). State is stored locally as JSON and atomically replaced on writes; this starter is intended for a single process, not concurrent multi-instance deployment. Authentication, external SIS/LMS integrations, and distributed persistence are outside its scope.
+## Development
+
+- Keep changes focused and compatible with the existing project structure.
+- Add or update tests for behavioral changes.
+- Do not commit secrets or environment-specific credentials.
+- Document public interfaces and operational requirements.
+- Preserve backward compatibility where practical.
+
+---
+
+## Contributing
+
+Contributions are welcome when they improve correctness, usability, maintainability, documentation, security, or interoperability.
+
+1. Create a focused branch.
+2. Implement and document the change.
+3. Run the relevant validation commands.
+4. Open a pull request with a clear technical summary.
+
+Please distinguish implemented behavior from proposed or experimental work.
+
+---
+
+## License
+
+See [LICENSE](LICENSE) for the repository's license terms.
+
+---
+
+<p align="center">
+  <strong>🌿 ECO-SYS — Build Independently. Integrate Intelligently. Scale Responsibly.</strong>
+</p>
